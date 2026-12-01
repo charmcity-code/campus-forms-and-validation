@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 10 Demo: Contact Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Bean There Cafe</h1>
+      <p>Week 10 demo: a contact form with validation, plus a fetch bonus.</p>
+    </header>
+
+    <main>
+      <!-- Section 1: the contact form -->
+      <section>
+        <h2>1. Contact us</h2>
+        <form id="contactForm" novalidate>
+          <!-- The label's "for" must match the input's "id". That link is what the rubric checks. -->
+          <!-- aria-describedby connects the input to its error message for screen readers. -->
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" aria-describedby="nameError" />
+            <p class="error" id="nameError"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" aria-describedby="emailError" />
+            <p class="error" id="emailError"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" aria-describedby="phoneError" />
+            <p class="error" id="phoneError"></p>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              rows="4"
+              aria-describedby="messageError"
+            ></textarea>
+            <p class="error" id="messageError"></p>
+          </div>
+
+          <button type="submit">Send message</button>
+          <p id="formStatus" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <!-- Section 2: fetch bonus -->
+      <section>
+        <h2>2. Meet a random dog (bonus)</h2>
+        <button type="button" id="dogButton">Show me a dog</button>
+        <p id="dogStatus" aria-live="polite"></p>
+        <img id="dogImage" alt="A random dog from the Dog CEO API" hidden />
+      </section>
+    </main>
+  </body>
+</html>

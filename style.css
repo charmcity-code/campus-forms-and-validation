@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1a1a40;
+  background: #faf9f4;
+  line-height: 1.5;
+}
+
+header {
+  background: #0d1137;
+  color: #ffffff;
+  padding: 1.5rem;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+  border: 2px solid #767676;
+  border-radius: 4px;
+}
+
+/* A red border when JavaScript marks a field invalid */
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #b00020;
+}
+
+.error {
+  color: #b00020;
+  margin: 0.25rem 0 0;
+  min-height: 1.5em;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  font: inherit;
+  color: #ffffff;
+  background: #4b4eed;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Keep a visible focus outline for keyboard users */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #0d1137;
+  outline-offset: 2px;
+}
+
+#dogImage {
+  display: block;
+  max-width: 100%;
+  max-height: 20rem;
+  border-radius: 4px;
+}
+
+#dogImage[hidden] {
+  display: none;
+}
