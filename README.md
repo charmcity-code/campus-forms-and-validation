@@ -1,4 +1,4 @@
-# Week 10 Demo: Contact Form with Validation
+# Week 9 Demo: Contact Form with Validation
 
 A small practice page for this week's discussion. It shows everything Homework 8 asks for, and the form also works as the JavaScript interaction for your Capstone Draft.
 
